@@ -16,7 +16,7 @@ Load each skill named below when you reach its step, not before.
 3. **Check.** Run the project's own checks. Go on when they pass; when one
    fails for a reason outside this task, say which and why.
 4. **Commit.** Load `commit`.
-5. **Open the pull request.** Load `open-pr`.
+5. **Open the pull request.** Load `pull-request`.
 
 A second problem found on the way is not part of this task. Note it, and name
 it in your last message.

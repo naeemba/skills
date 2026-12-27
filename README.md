@@ -8,7 +8,7 @@ ones are lists that name the small ones.
 | `build-task` | Takes a task to an open pull request, using the three below |
 | `write-tests` | Writes tests that fail when the behaviour breaks |
 | `commit` | Turns finished changes into clean commits |
-| `open-pr` | Opens a pull request a reviewer can understand |
+| `pull-request` | Opens a pull request, or a merge request, a reviewer can understand |
 
 ## Install
 

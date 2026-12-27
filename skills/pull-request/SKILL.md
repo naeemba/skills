@@ -1,5 +1,5 @@
 ---
-name: open-pr
+name: pull-request
 description: >-
   Open a pull request (a merge request on GitLab) that a reviewer can
   understand without asking. Use when finished work goes up for review, or when
