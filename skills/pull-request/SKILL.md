@@ -1,27 +1,40 @@
 ---
 name: pull-request
 description: >-
-  Open a pull request (a merge request on GitLab) that a reviewer can
-  understand without asking. Use when finished work goes up for review, or when
-  an open request's description no longer matches its changes. Not for
-  reviewing someone else's request, nor for merging one.
+  Every pull request and merge request is opened here. Always use this skill
+  instead of opening one yourself, even when nobody names it. Also for updating
+  one that is already open. Not for reviewing or merging.
 ---
 
-1. **Check the branch.** Everything is committed, the checks pass, and the diff
-   against the base branch holds this task only.
-2. **Look for one already open** on this branch. If there is one, update it
-   instead of opening another.
-3. **Write the title** the way a commit subject is written: what is different
-   now, in under 72 characters.
-4. **Write the description**, using the repository's template when it has one:
-   - what changes, and why;
-   - for a bug, its cause; for a feature, where each thing asked for is done;
-   - how it was tested: the commands, and what they showed;
-   - what was left out, and anything the reviewer should look at closely.
-5. **Push and open it**: `gh pr create` on GitHub, `glab mr create` on GitLab.
+## Check
 
-Say only what is true: a check you did not run is listed as not run. When the
-repository is public, keep private names, paths, links and data out of the
-title, the description and the screenshots.
+1. Read the commits and the diff against the main branch. They must be one task.
+   If they aren't, or there is nothing to open, return with the reason.
+2. Run the project's checks. If one fails, return with the reason.
 
-Done when the request is open. Give its link. Merging is a separate decision.
+## Title
+
+Same rules as a commit message: `type(scope): what changed`
+
+If the request has a ticket id, put it first:
+`[TICKET-ID] type(scope): what changed`
+
+Good: `[SHOP-142] fix(login): show an error page for an expired link`
+
+## Description
+
+Use the project's template if it has one. If not:
+
+- What: what is different now, in one or two sentences
+- Why: the reason for it, and for a bug, its cause
+- Tested: what was run, and the result
+
+Short and plain. Only what is true, and nothing private.
+
+## Open
+
+Push the branch and open the request: `gh` for GitHub, `glab` for GitLab. If the
+branch already has one open, update it instead. Don't change code, and don't
+merge.
+
+Return the link, or the reason.

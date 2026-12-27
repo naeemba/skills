@@ -31,4 +31,4 @@ skill.
 
 ## At the end
 
-Use `/pull-request` to create the pull request.
+Run `/pull-request` with the request and what the type's skill returned.
