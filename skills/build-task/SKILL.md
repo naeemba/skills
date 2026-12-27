@@ -24,6 +24,23 @@ description: >-
 - Packages: run `/update-dependencies`.
 - Anything else: return the request and do nothing.
 
+## Branch
+
+Once the type is known, and before running its skill: on the main branch, make a
+new branch. Already on another branch, stay on it.
+
+Name it `type/what-it-is-about`:
+
+- type is one of: `fix` for a bug, `feat` for a feature, `refactor` for a
+  clean-up, `build` for packages
+- two to five words, from the request
+- all lowercase, words joined with `-`
+- a bug's branch says what goes wrong, not the cause
+
+Good: `fix/expired-login-link`
+
+Bad: `Fix_Login`, `fix/bug`, `my-changes`
+
 ## At the end
 
 Use `/pull-request` to create the pull request.
