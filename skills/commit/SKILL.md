@@ -1,23 +1,36 @@
 ---
 name: commit
 description: >-
-  Turn finished changes into clean commits. Use when asked to commit, or when a
-  task reaches its commit step. Not while the work is unfinished, nor when asked
-  to leave the changes uncommitted.
+  Every commit goes through here. Always use this skill instead of running git
+  commit yourself, however small the commit and even when nobody names it. Stage
+  the changes you want first: it commits what is staged and nothing else. Not
+  for pushing.
 ---
 
-1. **Look.** Read `git status` and the full diff, and `git log --oneline -10`
-   for how this repository writes its subjects.
-2. **Split.** One commit is one change you can name in one sentence. A refactor
-   the change needs goes in its own commit, before it. Tests go with the code
-   they test.
-3. **Stage by name.** Add the files or hunks of this change only. Leave out
-   secrets, debugging leftovers and files you did not mean to touch.
-4. **Write the message.** The subject says what is different now, in under 72
-   characters. Add a body when the reason is not obvious from the diff, and
-   have it say why.
-5. **Verify.** `git status` shows only what you left out on purpose.
+## Check
 
-When a hook refuses the commit, fix what it found and commit again.
+Read `git diff --cached`. It must do one thing. If it does more, or nothing is
+staged, don't commit: return with the reason.
 
-Committing is not pushing. Push when asked, or when the next step needs it.
+## Message
+
+One short sentence: `type(scope): what changed`
+
+- type is one of: `feat`, `fix`, `refactor`, `perf`, `style`, `test`, `docs`,
+  `build`, `ci`, `chore`, `revert`
+- scope is optional: the part of the project it touches
+- all lowercase, except names
+- present tense: "add", not "added"
+- no full stop at the end
+- under 72 characters
+- no body
+
+Good: `fix(login): show an error page for an expired link`
+
+Bad: `Fixed some login stuff and updated the README.`
+
+## Commit
+
+Commit what is staged. Don't stage anything else, and don't push.
+
+Return the commit's message, or the reason.

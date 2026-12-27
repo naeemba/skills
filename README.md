@@ -8,7 +8,7 @@ ones are lists that name the small ones.
 | `build-task` | Where every code change starts: the rules, and which skill does the work |
 | `fix-bug` | Fixes one bug, from a failing test to a commit |
 | `write-tests` | Writes tests that fail when the behaviour breaks |
-| `commit` | Turns finished changes into clean commits |
+| `commit` | Commits what is staged, if it does one thing |
 | `pull-request` | Opens a pull request, or a merge request, a reviewer can understand |
 
 ## Install
