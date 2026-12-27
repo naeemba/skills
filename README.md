@@ -5,7 +5,7 @@ ones are lists that name the small ones.
 
 | Skill | What it does |
 | --- | --- |
-| `build-task` | Takes a task to an open pull request, using the three below |
+| `build-task` | Where every code change starts: the rules, and which skill does the work |
 | `write-tests` | Writes tests that fail when the behaviour breaks |
 | `commit` | Turns finished changes into clean commits |
 | `pull-request` | Opens a pull request, or a merge request, a reviewer can understand |

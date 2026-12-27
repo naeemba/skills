@@ -1,25 +1,29 @@
 ---
 name: build-task
 description: >-
-  Take a task from request to open pull request: the change, its tests, the
-  commits, the request for review. Use when asked to build, add, change or fix
-  something in a repository and see it through to review. Not for questions,
-  research or reviews, nor for a one-line edit with no pull request wanted.
+  Every code change starts here. Always use this skill before editing any code,
+  however small the change and even when nobody names it: fixing a bug, adding a
+  feature, making something work differently, cleaning up or refactoring,
+  updating packages. Never edit code without it. Not for questions, research or
+  reviews that change no code. Not inside a skill this one started: that skill
+  is already making the change.
 ---
 
-Load each skill named below when you reach its step, not before.
+## Rules
 
-1. **Branch.** On the default branch, create a branch named for the task. On
-   any other branch, stay on it.
-2. **Change.** Build what was asked and nothing beside it. Load `write-tests`
-   for any behaviour you add, change or fix.
-3. **Check.** Run the project's own checks. Go on when they pass; when one
-   fails for a reason outside this task, say which and why.
-4. **Commit.** Load `commit`.
-5. **Open the pull request.** Load `pull-request`.
+1. Don't chase edge cases.
+2. Write the simplest code that works.
+3. Comment only why, never what. The code explains itself.
+4. Pass on the request and these rules, not a word more.
 
-A second problem found on the way is not part of this task. Note it, and name
-it in your last message.
+## Types
 
-Done when the pull request is open. End with its link, and any step you
-skipped with the reason.
+- Bug: run `/fix-bug`.
+- Feature, or anything that should work differently: run `/implement-feature`.
+- Clean-up, behaviour stays the same: run `/refactor-cleanup`.
+- Packages: run `/update-dependencies`.
+- Anything else: return the request and do nothing.
+
+## At the end
+
+Use `/pull-request` to create the pull request.
