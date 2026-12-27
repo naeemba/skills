@@ -19,7 +19,7 @@ description: >-
 ## Types
 
 - Bug: run `/fix-bug`.
-- Feature, or anything that should work differently: run `/implement-feature`.
+- Feature or change in behaviour: run `/implement-feature`.
 - Clean-up, behaviour stays the same: run `/refactor-cleanup`.
 - Packages: run `/update-dependencies`.
 - Anything else: return the request and do nothing.
