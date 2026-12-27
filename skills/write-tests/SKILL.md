@@ -1,27 +1,26 @@
 ---
 name: write-tests
 description: >-
-  Write tests that fail when the behaviour breaks. Use when code gains, changes
-  or fixes behaviour, or when asked for tests. Not for changes to documentation,
-  formatting or styling, nor for renames and moves existing tests already cover.
+  Every test is written here. Always use this skill instead of writing or
+  changing a test yourself, even when nobody names it. Not for running tests
+  that already exist.
 ---
 
-1. **Find the pattern.** Read a test next to the code you change. Use the same
-   runner, helpers, folder and naming.
-2. **List the behaviours.** One line each: what goes in, what must come out.
-   Cover the normal case, each branch you added, and the edges that can really
-   happen: empty, missing, refused, too large.
-3. **Write one test per behaviour.** Name it for the behaviour, as in "refuses
-   an expired token". Assert the result a caller sees, not which internal
-   functions ran.
-4. **See it red.** For a bug, write the test first and run it: it fails because
-   of the bug. For new code, break the code for a moment and check the test
-   fails, then put the code back.
-5. **See it green.** Run the new tests, then the ones around them.
+## Write
 
-Mock only what the test cannot own: the network, the clock, another service.
+1. Look at the tests the project already has, and write yours the same way, in
+   the same place.
+2. Test what the request asks for, and nothing else.
+3. Test what the code does, not how it does it.
+4. As few tests as possible, each named for what should happen.
 
-An existing test that now fails is telling you something. Change it only when
-the task changes that behaviour, and say so.
+## Run
 
-Done when every behaviour on the list has a test you have seen fail and pass.
+Run them. They must pass, or fail if the request asks for a failing test, and
+for the reason it gives.
+
+## Limits
+
+Change only tests, never the code they test. Don't commit.
+
+Return the tests and their result, or the reason.
