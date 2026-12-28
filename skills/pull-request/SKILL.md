@@ -23,12 +23,12 @@ default branch.
 
 ## Title
 
-Same rules as a commit message: `type(scope): what changed`
+`[TICKET-ID][Type] What changed`, or `[Type] What changed` without a ticket
 
-If the request has a ticket id, put it first:
-`[TICKET-ID] type(scope): what changed`
+- Type is the branch's type with a capital
+- present tense, no full stop at the end, under 72 characters
 
-Good: `[SHOP-142] fix(login): show an error page for an expired link`
+Good: `[SHOP-142][Fix] Show an error page for an expired link`
 
 ## Description
 
