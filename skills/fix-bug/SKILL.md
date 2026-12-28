@@ -1,8 +1,8 @@
 ---
 name: fix-bug
 description: >-
-  Fixes one bug, from a failing test to a commit. Only /build-task runs this.
-  When asked to fix a bug, use /build-task instead.
+  Fixes one bug, from a failing test to a commit. Only /build-task and
+  /fix-comments run this. When asked to fix a bug, use /build-task instead.
 context: fork
 background: false
 ---

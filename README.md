@@ -21,6 +21,7 @@ ones are lists that name the small ones.
 | `pr-severity` | Says whether a change needs a human to review it |
 | `pull-request` | Opens a pull request, or a merge request, a reviewer can understand |
 | `review-pull-request` | Reviews a pull request, or a merge request, and posts what it finds |
+| `fix-comments` | Fixes the open review comments, or turns them down with a reason |
 | `check-fixes` | Checks that the problems found in a review are really fixed |
 
 ## Install
