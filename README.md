@@ -9,6 +9,8 @@ ones are lists that name the small ones.
 | `create-branch` | Makes and names the branch |
 | `fix-bug` | Fixes one bug, from a failing test to a commit |
 | `implement-feature` | Builds one small, clearly specified feature, up to a commit |
+| `refactor-cleanup` | Cleans up code without changing what it does |
+| `update-dependencies` | Updates packages to their latest patch versions |
 | `write-tests` | Writes and runs the tests a request asks for |
 | `commit` | Commits what is staged, if it does one thing |
 | `pr-severity` | Says whether a change needs a human to review it |
