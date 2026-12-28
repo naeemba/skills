@@ -10,6 +10,7 @@ ones are lists that name the small ones.
 | `fix-bug` | Fixes one bug, from a failing test to a commit |
 | `write-tests` | Writes and runs the tests a request asks for |
 | `commit` | Commits what is staged, if it does one thing |
+| `pr-severity` | Says whether a change needs a human to review it |
 | `pull-request` | Opens a pull request, or a merge request, a reviewer can understand |
 
 ## Install
