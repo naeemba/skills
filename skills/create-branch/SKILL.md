@@ -4,6 +4,8 @@ description: >-
   Every new branch is made here. Always use this skill instead of making a
   branch yourself, even when nobody names it. Not for switching to a branch that
   already exists.
+context: fork
+background: false
 ---
 
 ## Check

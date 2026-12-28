@@ -3,6 +3,8 @@ name: pr-severity
 description: >-
   Says whether a change needs a human to review it, or AI approval is enough.
   Use when opening or updating a pull request. Not for reviewing the code.
+context: fork
+background: false
 ---
 
 Read the whole diff against the main branch.
