@@ -7,7 +7,7 @@ If you were told the whole change is wrong, check only that first:
   and you will get everything they find.
 
 1. Open the code for each one and try to prove it wrong.
-2. Join the ones with the same cause.
+2. Join the ones with the same cause, and list every place in the comment.
 3. When two disagree, pick one. Works beats fits, and fits beats simple. If a
    simpler way loses but is right for the whole project, it is work for later.
 4. Drop it if:
