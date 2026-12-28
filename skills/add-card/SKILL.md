@@ -67,12 +67,14 @@ Return every card: its type, title and id.
 - Why we need to know, and what it decides
 - Where to look
 - Done when: what the answer must include
+- Found in: the link
 
 `[Chore] What will be done`
 
 - Why now
 - Done when: what anyone can check
 - Where: the file
+- Found in: the link
 
 ## Priority
 
