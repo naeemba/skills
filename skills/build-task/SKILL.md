@@ -26,7 +26,8 @@ description: >-
 
 ## Branch
 
-Once the type is known, run `/create-branch` with the request, then the type's
+Once the type is known, run `/create-branch` with the request. If it returns a
+reason instead of a branch, stop and return the reason. If not, run the type's
 skill.
 
 ## At the end
