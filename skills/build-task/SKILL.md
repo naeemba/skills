@@ -18,11 +18,12 @@ description: >-
 
 ## Types
 
+- Text, when only docs, skills or instructions change, whatever the reason: run
+  `/edit-text`.
 - Bug: run `/fix-bug`.
 - Feature or change in behaviour: run `/implement-feature`.
 - Clean-up, behaviour stays the same: run `/refactor-cleanup`.
 - Packages: run `/update-dependencies`.
-- Text: docs, skills, instructions: run `/edit-text`.
 - Anything else: return the request and do nothing.
 
 ## Branch
