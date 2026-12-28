@@ -32,3 +32,6 @@ skill.
 ## At the end
 
 Run `/pull-request` with the request and what the type's skill returned.
+
+If it returned because the request is too big or unclear, open nothing: return
+the reason, and suggest `/write-spec`.

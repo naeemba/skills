@@ -6,6 +6,9 @@ ones are lists that name the small ones.
 | Skill | What it does |
 | --- | --- |
 | `build-task` | Where every code change starts: the rules, and which skill does the work |
+| `write-spec` | Turns a big or unclear idea into a written spec, by asking questions |
+| `check-spec` | Reads a spec as its builder would, and says what is missing |
+| `break-down` | Splits an approved spec into small tasks on the board |
 | `create-branch` | Makes and names the branch |
 | `fix-bug` | Fixes one bug, from a failing test to a commit |
 | `implement-feature` | Builds one small, clearly specified feature, up to a commit |

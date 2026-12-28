@@ -16,7 +16,7 @@ Already on a branch other than the main one? Stay on it and return its name.
 
 `type/what-it-is-about`
 
-- type is one of: `fix`, `feat`, `refactor`, `build` (for packages)
+- type is one of: `fix`, `feat`, `refactor`, `docs`, `build` (for packages)
 - two to five words, from the request
 - all lowercase, words joined with `-`
 - a bug's branch says what goes wrong, not the cause
