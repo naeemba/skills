@@ -7,7 +7,9 @@ context: fork
 background: false
 ---
 
-Read the whole diff against the main branch.
+Read the whole diff against the base you were given. If you weren't given one, it
+is the branch the project's rules say to merge into, or the remote's default
+branch.
 
 ## Check
 

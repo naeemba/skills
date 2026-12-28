@@ -8,9 +8,15 @@ context: fork
 background: false
 ---
 
+## Base
+
+The base is the branch the project starts new work from. Its rules say which. If
+they don't, it is the remote's default branch.
+
 ## Check
 
-Already on a branch other than the main one? Stay on it and return its name.
+Already on a branch that is neither the base nor the remote's default? Stay on it
+and return its name.
 
 ## Name
 
@@ -27,6 +33,6 @@ Bad: `Fix_Login`, `fix/bug`, `my-changes`
 
 ## Create
 
-Make the branch from the latest main branch and switch to it. Don't push.
+Make the branch from the latest base and switch to it. Don't push.
 
 Return the branch's name, or the reason.
