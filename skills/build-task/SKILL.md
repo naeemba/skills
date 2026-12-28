@@ -1,12 +1,12 @@
 ---
 name: build-task
 description: >-
-  Every code change starts here. Always use this skill before editing any code,
-  however small the change and even when nobody names it: fixing a bug, adding a
-  feature, making something work differently, cleaning up or refactoring,
-  updating packages. Never edit code without it. Not for questions, research or
-  reviews that change no code. Not inside a skill this one started: that skill
-  is already making the change.
+  Every change to the project's files starts here. Always use this skill before
+  editing any file, however small the change and even when nobody names it:
+  fixing a bug, adding a feature, making something work differently, cleaning up
+  or refactoring, updating packages, editing docs, skills or instructions. Never
+  edit a file without it. Not for questions, research or reviews that change no
+  files. Not inside a skill that is already making the change.
 ---
 
 ## Rules
@@ -18,6 +18,8 @@ description: >-
 
 ## Types
 
+- Text, when only docs, skills or instructions change, whatever the reason: run
+  `/edit-text`.
 - Bug: run `/fix-bug`.
 - Feature or change in behaviour: run `/implement-feature`.
 - Clean-up, behaviour stays the same: run `/refactor-cleanup`.
