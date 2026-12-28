@@ -43,6 +43,8 @@ Show the person the spec. Only a clear yes to the written spec counts. Then add
 this line at the top: `Approved: <name>, <date>`. If the spec changes later,
 remove the line and ask again.
 
-Run `/create-branch`, stage the spec, run `/commit` and `/pull-request`.
+Run `/create-branch` with what the spec is about and the spec's path. If it
+returns a reason instead of a branch, stop and return the reason. If not, stage
+the spec, and run `/commit` and `/pull-request`.
 
 Return the link, and say that `/break-down` comes next.

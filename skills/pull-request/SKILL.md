@@ -8,9 +8,15 @@ context: fork
 background: false
 ---
 
+## Base
+
+The base is the branch the request merges into. If one is already open, it is
+that one's target. If not, the project's rules say which, or it is the remote's
+default branch.
+
 ## Check
 
-1. Read the commits and the diff against the main branch. They must be one task.
+1. Read the commits and the diff against the base. They must be one task.
    If they aren't, or there is nothing to open, return with the reason.
 2. If behaviour changed and no test covers it, return with the reason.
 3. Run the project's checks. If one fails, return with the reason.
@@ -26,7 +32,8 @@ Good: `[SHOP-142] fix(login): show an error page for an expired link`
 
 ## Description
 
-Run `/pr-severity`, and put its result and reason at the very top, in bold.
+Run `/pr-severity` with the base, and put its result and reason at the very top,
+in bold.
 
 Then use the project's template if it has one. If not:
 
@@ -39,8 +46,8 @@ Short and plain. Only what is true, and nothing private.
 
 ## Open
 
-Push the branch and open the request: `gh` for GitHub, `glab` for GitLab. If the
-branch already has one open, update it instead. Don't change code, and don't
-merge.
+Push the branch and open the request into the base: `gh` for GitHub, `glab` for
+GitLab. If the branch already has one open, update it instead. Don't change code,
+and don't merge.
 
 Return the link, or the reason.
