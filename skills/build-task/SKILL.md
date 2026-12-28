@@ -1,0 +1,34 @@
+---
+name: build-task
+description: >-
+  Every code change starts here. Always use this skill before editing any code,
+  however small the change and even when nobody names it: fixing a bug, adding a
+  feature, making something work differently, cleaning up or refactoring,
+  updating packages. Never edit code without it. Not for questions, research or
+  reviews that change no code. Not inside a skill this one started: that skill
+  is already making the change.
+---
+
+## Rules
+
+1. Don't chase edge cases.
+2. Write the simplest code that works.
+3. Comment only why, never what. The code explains itself.
+4. Pass on the request and these rules, not a word more.
+
+## Types
+
+- Bug: run `/fix-bug`.
+- Feature or change in behaviour: run `/implement-feature`.
+- Clean-up, behaviour stays the same: run `/refactor-cleanup`.
+- Packages: run `/update-dependencies`.
+- Anything else: return the request and do nothing.
+
+## Branch
+
+Once the type is known, run `/create-branch` with the request, then the type's
+skill.
+
+## At the end
+
+Run `/pull-request` with the request and what the type's skill returned.
