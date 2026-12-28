@@ -20,6 +20,7 @@ ones are lists that name the small ones.
 | `commit` | Commits what is staged, if it does one thing |
 | `pr-severity` | Says whether a change needs a human to review it |
 | `pull-request` | Opens a pull request, or a merge request, a reviewer can understand |
+| `review-pull-request` | Reviews a pull request, or a merge request, and posts what it finds |
 
 ## Install
 
