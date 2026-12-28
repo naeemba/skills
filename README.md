@@ -9,6 +9,7 @@ ones are lists that name the small ones.
 | `write-spec` | Turns a big or unclear idea into a written spec, by asking questions |
 | `check-spec` | Reads a spec as its builder would, and says what is missing |
 | `break-down` | Splits an approved spec into small tasks on the board |
+| `add-card` | Saves work for later as a card on the project's board |
 | `create-branch` | Makes and names the branch |
 | `fix-bug` | Fixes one bug, from a failing test to a commit |
 | `implement-feature` | Builds one small, clearly specified feature, up to a commit |
@@ -19,6 +20,7 @@ ones are lists that name the small ones.
 | `commit` | Commits what is staged, if it does one thing |
 | `pr-severity` | Says whether a change needs a human to review it |
 | `pull-request` | Opens a pull request, or a merge request, a reviewer can understand |
+| `review-pull-request` | Reviews a pull request, or a merge request, and posts what it finds |
 
 ## Install
 
