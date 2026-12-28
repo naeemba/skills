@@ -39,7 +39,10 @@ Run `/check-spec` with the file. Fix what you can, and ask the person the rest.
 
 ## Approve
 
-Show the person the spec. Only a clear yes to the written spec counts. Then run
-`/create-branch`, stage the spec, run `/commit` and `/pull-request`.
+Show the person the spec. Only a clear yes to the written spec counts. Then add
+this line at the top: `Approved: <name>, <date>`. If the spec changes later,
+remove the line and ask again.
 
-Return the link, and say that `/break-down` comes next, once it is merged.
+Run `/create-branch`, stage the spec, run `/commit` and `/pull-request`.
+
+Return the link, and say that `/break-down` comes next.
