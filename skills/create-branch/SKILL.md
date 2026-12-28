@@ -15,8 +15,17 @@ they don't, it is the remote's default branch.
 
 ## Check
 
-Already on a branch that is neither the base nor the remote's default? Stay on it
-and return its name.
+On the base or the remote's default branch? Make a new one.
+
+On any other branch, read its name and its commits since the base:
+
+- They are about this request, or it has no work on it yet: stay on it and return
+  its name.
+- They are about something else: make a new one from the base, not from here.
+- You can't tell: return with the reason.
+
+If you need a new one and there are uncommitted changes that aren't for this
+request, make nothing and return with the reason.
 
 ## Name
 
