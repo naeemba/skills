@@ -18,12 +18,24 @@ background: false
 5. Plan the smallest change that fixes them all.
 6. Check what else that change affects, and adjust the plan if it breaks
    something.
-7. Apply it, and run the new test and the related ones. If the new test still
+7. Turn the bug down if the case is rare, the harm is small and the change adds
+   a condition. Never turn down lost data, wrong money or stock, or a security
+   problem. To turn it down, remove the new test and return.
+8. Read the history of the code the change touches. If an earlier fix on this
+   branch or for this request already changed it, don't add another condition:
+   make the rule simpler, and go back to step 6. If you can't without undoing
+   the earlier fix, remove the new test and return with the question for the
+   person.
+9. Apply it, and run the new test and the related ones. If the new test still
    fails, undo the change, keep the test, and go back to step 3.
-8. If you took a screenshot before, take the same one again.
-9. Stage the test and the fix, and run `/commit`.
+10. If you took a screenshot before, take the same one again.
+11. Stage the test and the fix, and run `/commit`.
 
 ## Return
 
-The cause, what changed, the commit, and where the screenshots are. Or the
-reason it wasn't fixed.
+One of these:
+
+- Fixed: the cause, what changed, the commit, and where the screenshots are.
+- Turned down: the cause, and what happens if it is left.
+- Stopped: the cause, and the question for the person.
+- Not fixed: the reason.
