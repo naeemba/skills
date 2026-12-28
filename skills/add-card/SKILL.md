@@ -14,14 +14,18 @@ see how it is used.
 
 For each thing you were given:
 
-1. Look for the same thing on the board, also in Done and Cancelled. If it is
-   open, comment on it instead. If it was cancelled, leave it.
+1. Look for the same thing on the board, also in Done and Cancelled.
+   - Open: comment on it instead.
+   - Done: it came back. Add a new card that names the old one.
+   - Cancelled: don't add it again. Return the old card and why it was
+     cancelled, or say that no reason was written.
 2. Pick the type, and fill in its template. Leave out a line you don't know.
    Never guess.
-3. Add it to the backlog. The command makes the board if there isn't one.
+3. Add it to the backlog. Set a milestone only if you were given one. The
+   command makes the board if there isn't one.
 
-Never put a security hole on a board that is committed to a public repository.
-Return it to the person instead.
+If the repository is public and the board is committed, don't write a security
+hole on it: anyone could read it before it is fixed. Tell the person instead.
 
 If git neither tracks nor ignores the board, say so.
 
@@ -51,10 +55,24 @@ Return every card: its type, title and id.
 - Where: the file
 - Found in: the link
 
-`[Idea] What we could add`
+`[Feature] What people will be able to do`
 
 - Who wants it, and why
+- Done when: what anyone can check
+- Not included
 - Found in: the link
+
+`[Research] The question to answer`
+
+- Why we need to know, and what it decides
+- Where to look
+- Done when: what the answer must include
+
+`[Chore] What will be done`
+
+- Why now
+- Done when: what anyone can check
+- Where: the file
 
 ## Priority
 
