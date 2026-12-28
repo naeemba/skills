@@ -10,7 +10,8 @@ description: >-
 
 1. Read the commits and the diff against the main branch. They must be one task.
    If they aren't, or there is nothing to open, return with the reason.
-2. Run the project's checks. If one fails, return with the reason.
+2. If behaviour changed and no test covers it, return with the reason.
+3. Run the project's checks. If one fails, return with the reason.
 
 ## Title
 
@@ -23,11 +24,14 @@ Good: `[SHOP-142] fix(login): show an error page for an expired link`
 
 ## Description
 
-Use the project's template if it has one. If not:
+Run `/pr-severity`, and put its result and reason at the very top, in bold.
+
+Then use the project's template if it has one. If not:
 
 - What: what is different now, in one or two sentences
 - Why: the reason for it, and for a bug, its cause
 - Tested: what was run, and the result
+- Screenshots: before and after, if you were given any
 
 Short and plain. Only what is true, and nothing private.
 
