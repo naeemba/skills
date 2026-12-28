@@ -15,6 +15,7 @@ reason.
 - small: it fits in one pull request that is easy to review
 - testable: it says what should happen, so anyone can check that it does
 - specified: nothing important is left to guess
+- not there yet: say which parts the code already does, and build only the rest
 
 ## Steps
 
@@ -24,7 +25,8 @@ reason.
 3. If it changes a screen, take a screenshot of how it looks now. The project's
    docs say how to start the app. Keep pictures outside the repository.
 4. Build it.
-5. Run `/write-tests` with the request, then run the related tests.
+5. Run `/write-tests` with the request, then run the related tests. Then break
+   the new behaviour, see the new test fail, and put it back.
 6. If you took a screenshot before, take the same one again.
 7. Stage the change and its tests, and run `/commit`.
 
