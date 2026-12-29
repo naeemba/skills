@@ -5,8 +5,6 @@ description: >-
   commit yourself, however small the commit and even when nobody names it. Stage
   the changes you want first: it commits what is staged and nothing else. Not
   for pushing.
-context: fork
-background: false
 ---
 
 ## Check
