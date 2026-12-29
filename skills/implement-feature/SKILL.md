@@ -26,10 +26,11 @@ reason.
 3. If it changes a screen, take a screenshot of how it looks now. The project's
    docs say how to start the app. Keep pictures outside the repository.
 4. Build it.
-5. Run `/write-tests` with the request, then run the related tests. Then break
-   the new behaviour, see the new test fail, and put it back.
+5. Run `/write-tests` with the request, then run the related tests. Then stage
+   the change and its tests, break the new behaviour, see the new test fail, and
+   undo the break with `git restore`.
 6. If you took a screenshot before, take the same one again.
-7. Stage the change and its tests, and run `/commit`.
+7. Run `/commit`.
 
 ## Return
 
