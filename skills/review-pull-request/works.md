@@ -1,6 +1,7 @@
 Is it correct, safe, fast and tested?
 
-1. Read the results of the project's checks. Run them only if there are none.
+1. See which of the project's checks really ran, and their results. A green
+   pipeline can skip the tests. Run the ones that didn't run.
 2. Follow the code from start to end with real values. Where is the result
    wrong?
 3. If code moved, compare it with the old version. Did it lose a check?
