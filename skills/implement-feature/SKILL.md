@@ -20,8 +20,9 @@ reason.
 ## Steps
 
 1. Find where it belongs in the code, and what is already there to reuse.
-2. Plan the smallest change that does what was asked, and nothing more. If the
-   plan shows it isn't small after all, return with the reason.
+2. Plan the smallest change that does what was asked, and nothing more. List the
+   files it touches. If they do more than one job, or one person can't review
+   them in one sitting, it isn't small: return with the reason.
 3. If it changes a screen, take a screenshot of how it looks now. The project's
    docs say how to start the app. Keep pictures outside the repository.
 4. Build it.
