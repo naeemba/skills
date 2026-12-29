@@ -13,10 +13,10 @@ folder, and the rules below the steps. Never add what you think of the change.
 2. Run `right-change.md`. Go straight to step 4 only if it says the whole change
    is wrong. With any other findings, go on.
 3. Run `fits.md`, `simple.md` and `works.md` at the same time.
-4. Run `judge.md` with everything they found. If the person asked for a review
-   without posting, tell it to post nothing and save no cards, and to return
-   the comments and cards instead. If it says the change isn't wrong after all,
-   go back to step 3.
+4. Run `judge.md` with everything they found, word for word. If the person asked
+   for a review without posting, tell it to post nothing and save no cards, and
+   to return the comments and cards instead. If it says the change isn't wrong
+   after all, go back to step 3.
 5. Remove the worktree, and return what the judge returned.
 
 Nobody changes the code, and only the judge posts. The others return each
