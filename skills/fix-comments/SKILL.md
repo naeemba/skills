@@ -25,7 +25,8 @@ real.
 
 ## Fix
 
-- Something works wrongly: run `/fix-bug` with the comment.
+- Something works wrongly: run `/fix-bug` with the comment. Tell it which cards
+  on the board were found in this request, so it leaves those alone.
 - Anything else: make the smallest change, stage it, and run `/commit`.
 
 If an earlier fix already changed the same code, don't add another condition.
