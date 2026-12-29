@@ -14,7 +14,8 @@ If you were told the whole change is wrong, check only that first:
    - nobody reaches it in normal use, unless it loses data, gets money or stock
      wrong, or opens a security hole
    - the fix costs more than the problem
-   - it is only taste, or a linter's job
+   - it is only taste, or a linter's job. Breaking a written project rule is
+     not taste.
    - it is already posted
 5. If it was there before this change, don't post it. It is work for later.
 
