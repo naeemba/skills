@@ -19,7 +19,8 @@ Run the steps in order. Do none of their work yourself.
 5. Run `/check-fixes`. If a **Must fix** is still open and it isn't waiting for
    the person, run steps 4 and 5 once more. Never a third time.
 6. If nothing is left to fix, mark it ready, unless it was a draft before. Wait
-   for its checks.
+   for its checks. If fixes were pushed and the checks didn't run the tests, run
+   them yourself.
 7. Comment `Review loop finished: ` and the result, in one line.
 
 Return:
