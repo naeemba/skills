@@ -6,8 +6,9 @@ description: >-
 ---
 
 Each file named below is run by one fresh agent, and they all share one
-worktree. Give each the link, the worktree, the path of its file in this skill's
-folder, and the rules below the steps. Never add what you think of the change.
+worktree. Give each the link, the ticket if you were given one, the worktree, the
+path of its file in this skill's folder, and the rules below the steps. Never add
+what you think of the change.
 
 1. Check out the request's code in its own worktree.
 2. Run `right-change.md`. Go straight to step 4 only if it says the whole change

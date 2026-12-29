@@ -12,9 +12,9 @@ Run the steps in order. Do none of their work yourself.
    Never rebase. If you can't tell which side is right, stop and ask.
 2. Make it a draft, so its checks don't run on every push. Remember if it
    already was one. Comment `Review loop started`.
-3. Run `/review-pull-request`. If it says the whole change is wrong, go to step
-   7. If it posted nothing, go to step 6. If our comments from an earlier review
-   are still open, skip this step.
+3. Run `/review-pull-request` with everything you were given, the ticket too. If
+   it says the whole change is wrong, go to step 7. If it posted nothing, go to
+   step 6. If our comments from an earlier review are still open, skip this step.
 4. Run `/fix-comments`.
 5. Run `/check-fixes`. If a **Must fix** is still open and it isn't waiting for
    the person, run steps 4 and 5 once more. Never a third time.
