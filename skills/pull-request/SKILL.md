@@ -4,8 +4,6 @@ description: >-
   Every pull request and merge request is opened here. Always use this skill
   instead of opening one yourself, even when nobody names it. Also for updating
   one that is already open. Not for reviewing or merging.
-context: fork
-background: false
 ---
 
 ## Base
