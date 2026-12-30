@@ -13,6 +13,6 @@ Is it correct, safe, fast and tested?
 6. Is anything slow with real amounts of data: a query per item, or a list with
    no limit? Does anyone wait for work that could run later, or at the same
    time?
-7. Which new behaviour has no test? Which test would pass even if the code were
-   broken?
+7. Which new behaviour has no test? Break the new code in a temporary copy and
+   run its tests. Which still pass?
 8. If a screen changed, open it and look, on a phone's width too.
