@@ -10,6 +10,16 @@ background: false
 
 Read all the open comments before changing anything. Several may have one fix.
 
+## Someone else's comments
+
+Ours start with **Must fix** or **Suggestion**, and were judged before they were
+posted. If any other comments are open, run `judge.md` from the
+`review-pull-request` skill on those, in one fresh agent. Give it the link, the
+ticket and the comments. Tell it that they are already posted, that it must post
+nothing and save no cards, and to return a verdict and a reason for each.
+
+Fix what it keeps. Turn down what it drops, with its reason.
+
 ## Fix or turn down
 
 Turn one down if:
